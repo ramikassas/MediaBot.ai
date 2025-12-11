@@ -1,0 +1,7 @@
+{
+  "name": "MediaBot.ai - Premium Domain",
+  "description": "A premium landing page for the sale of MediaBot.ai, featuring interactive AI demos showcasing the domain's potential.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
